@@ -1,1 +1,3 @@
-Welcome to the la-fete wiki!
+* [Architecture](Architecture.md)
+* [Routes](Routes.md)
+* [Wireframes](Wireframes.md)
